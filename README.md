@@ -49,8 +49,7 @@ README.md                 # Project documentation
  -  Installation & Setup
 
 1.  Clone the Repository   
-bash
-git clone https://github.com/your-username/ai-healthmate.git
+bash https://github.com/Techflow-02/AI-health.git
 cd ai-healthmate
 
 
